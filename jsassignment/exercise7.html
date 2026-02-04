@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 7: Functions, Arrays, and Loops</title>
+</head>
+<body>
+    <h1>Exercise 7: Functions, Arrays, and Loops</h1>
+    <p>Open the browser console (F12) to see the output.</p>
+
+    <script>
+        // Array of numbers
+        let numbers = [5, 10, 15, 20, 25];
+
+        // Function to calculate sum of array
+        function sumArray(array) {
+            let sum = 0;
+            for (let i = 0; i < array.length; i++) {
+                sum += array[i];
+            }
+            return sum;
+        }
+
+        // Call the function and display result
+        console.log("Array: " + numbers);
+        console.log("Sum of array: " + sumArray(numbers));
+    </script>
+</body>
+</html>

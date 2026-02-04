@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 2: Functions and Conditional Statements</title>
+</head>
+<body>
+    <h1>Exercise 2: Functions and Conditional Statements</h1>
+    <p>Open the browser console (F12) to see the output.</p>
+
+    <script>
+        // Function to check if a person is an adult or minor
+        function isAdult(age) {
+            if (age >= 18) {
+                return "Adult";
+            } else {
+                return "Minor";
+            }
+        }
+
+        // Call the function with different ages
+        console.log("Age 25: " + isAdult(25));
+        console.log("Age 15: " + isAdult(15));
+        console.log("Age 18: " + isAdult(18));
+        console.log("Age 10: " + isAdult(10));
+    </script>
+</body>
+</html>

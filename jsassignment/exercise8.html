@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 8: Nested Loops</title>
+</head>
+<body>
+    <h1>Exercise 8: Nested Loops - Multiplication Table</h1>
+    <p>Open the browser console (F12) to see the output.</p>
+
+    <script>
+        // Nested loops to create multiplication table from 1 to 10
+        console.log("Multiplication Table (1 to 10):");
+        console.log("================================");
+
+        for (let i = 1; i <= 10; i++) {
+            let row = "";
+            for (let j = 1; j <= 10; j++) {
+                row += (i * j) + "\t";
+            }
+            console.log(row);
+        }
+    </script>
+</body>
+</html>
